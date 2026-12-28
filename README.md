@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/vipul-ved/DSA_leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [1202-smallest-string-with-swaps](https://github.com/vipul-ved/DSA_leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/vipul-ved/DSA_leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vipul-ved/DSA_leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/vipul-ved/DSA_leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [1201-ugly-number-iii](https://github.com/vipul-ved/DSA_leetcode/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -223,4 +225,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/vipul-ved/DSA_leetcode/tree/master/0672-bulb-switcher-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/vipul-ved/DSA_leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
